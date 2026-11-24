@@ -24,7 +24,7 @@
 				module = ./hosts/personal.nix;
 			};
 			alex-mbp-work = {
-				username = "alex"; # TODO: the work Mac's username
+				username = "alex.k";
 				module = ./hosts/work.nix;
 			};
 		};
