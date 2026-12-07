@@ -54,6 +54,7 @@
 			"vibe-island"
 			"visual-studio-code"
 			"hammerspoon"
+			"rex-app"
 		];
 
 		onActivation = {

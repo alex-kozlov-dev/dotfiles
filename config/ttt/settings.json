@@ -1,20 +1,43 @@
 {
   "version": 1,
-  "theme": "default-dark",
+  "theme": "vscode-dark-plus",
+  "appearance": {
+    "icons": "nerd-font",
+    "scrollbarGlyphs": "blocks",
+    "pointerShapes": true
+  },
   "editor": {
+    "autoClosing": {
+      "brackets": false,
+      "quotes": false,
+      "skipClosing": true,
+      "deletePairs": true,
+      "inStrings": false,
+      "plainText": false
+    },
     "tabSize": 4,
     "insertSpaces": true,
     "wordWrap": true,
+    "wordWrapColumn": 0,
     "diffMode": "split",
     "diffContext": "changes",
     "diffWordWrap": false,
+    "diffHighContrast": false,
+    "diffEmphasizeCollapsedRows": false,
+    "diffSigns": false,
+    "diffSignsColor": true,
+    "diffGutterHighlight": true,
+    "diffColorGutterNumbers": false,
+    "diffScrollbarGitMarks": false,
     "lineNumbers": true,
+    "selectionStyle": "background",
     "formatOnSave": false,
     "insertFinalNewline": true,
     "trimTrailingWhitespace": false,
     "focusOnOpen": false,
     "syntaxHighlight": true,
     "gitGutter": true,
+    "scrollbarGitMarks": true,
     "autoDedent": true,
     "autoIndent": true,
     "gutterStyle": "compact",
@@ -22,27 +45,49 @@
     "bracketPairColorization": false,
     "showTrailingNewline": true,
     "menuBar": true,
-    "transparentBackground": true
+    "transparentBackground": true,
+    "saveAllOnQuit": false,
+    "saveAllOnQuitExceptUnnamed": false
+  },
+  "quickOpen": {
+    "showHidden": false,
+    "showGitIgnored": false
   },
   "search": {
     "debounce": 350
   },
   "explorer": {
     "showHidden": true,
-    "showGitIgnored": true
+    "showGitIgnored": true,
+    "gitStatusColors": true,
+    "dimStagedGitColors": false,
+    "autoReveal": false,
+    "compactFolders": true
   },
   "sidebar": {
-    "width": 25
+    "width": 25,
+    "tabStyle": "label"
   },
   "git": {
     "fileView": "list"
   },
   "terminal": {
-    "scrollback": 1000
+    "scrollback": 1000,
+    "selectionStyle": "background",
+    "ctrlVPastes": true,
+    "padding_x": 1
   },
   "lsp": {
     "enabled": true,
     "servers": {
+      "nix": {
+        "command": [
+          "nixd"
+        ],
+        "languages": {
+          ".nix": "nix"
+        }
+      },
       "typescript": {
         "command": [
           "typescript-language-server",
@@ -58,14 +103,6 @@
           ".ts": "typescript",
           ".tsx": "typescriptreact"
         }
-      },
-      "nix": {
-        "command": [
-          "nixd"
-        ],
-        "languages": {
-          ".nix": "nix"
-        }
       }
     },
     "saveOnRename": false,
@@ -80,7 +117,14 @@
   "markdown": {
     "wrapWidth": 80
   },
+  "image": {
+    "protocol": "auto"
+  },
   "plugins": {
-    "enabled": true
+    "enabled": true,
+    "selectionStyle": "invert"
+  },
+  "welcome": {
+    "recentFolders": true
   }
 }
