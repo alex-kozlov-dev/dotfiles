@@ -29,3 +29,6 @@ end
 if test -f ~/.dotfiles/config/private/private.fish
     source ~/.dotfiles/config/private/private.fish
 end
+
+# Endor package firewall
+test -f ~/.config/endor/env.sh; and source ~/.config/endor/env.sh
