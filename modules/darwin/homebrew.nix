@@ -24,12 +24,13 @@
 			"mas"
 			"thefuck"
 			"worktrunk"
-			"herdr"
 			"moshi-hook"
 			"mosh"
 			"eugenioenko/ttt/ttt"
 			"beads"
 			"rust"
+			"glow"
+			"cntb"
 		];
 
 		casks = [
@@ -42,7 +43,6 @@
 			"raycast"
 			"sunsama"
 			"bartender"
-			"herdr-app"
 			"google-chrome"
 			"claude"
 			"macwhisper"
@@ -53,7 +53,6 @@
 			"telegram"
 			"vibe-island"
 			"visual-studio-code"
-			"hammerspoon"
 			"rex-app"
 		];
 

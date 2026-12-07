@@ -25,12 +25,6 @@ function qq --description "Ask Claude a quick question"
         "$argv"
 end
 
-# https://github.com/qu8n/herdr-automatic-rename
-# Auto rename hook
-for _f in $HOME/.config/herdr/plugins/github/herdr-automatic-rename-*/shell/hook.fish
-    test -r "$_f"; and source "$_f"; and break
-end
-
 # Private config (not in git)
 if test -f ~/.dotfiles/config/private/private.fish
     source ~/.dotfiles/config/private/private.fish

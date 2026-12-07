@@ -25,17 +25,6 @@
 		};
 
 		NSGlobalDomain.AppleICUForce24HourTime = true;
-
-		CustomUserPreferences = {
-			# Equivalent of Dock right-click > Options > Assign To: All Desktops.
-			# Makes the Herdr window show on the current Space when summoned via
-			# the Hammerspoon hotkey instead of switching to its own Space.
-			"com.apple.spaces" = {
-				"app-bindings" = {
-					"dev.herdr.app" = "AllSpaces";
-				};
-			};
-		};
 	};
 
 	# Git commit hash for darwin-version.

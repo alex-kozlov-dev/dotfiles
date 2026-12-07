@@ -22,8 +22,7 @@ in
 				IdentitiesOnly = "yes";
 			};
 		}
-		# The other Macs, over Tailscale SSH. Named hosts here are what herdr's
-		# "Add machine" picker lists.
+		# The other Macs, over Tailscale SSH.
 		// lib.mapAttrs (name: host: {
 			HostName = "${name}.${tailnet}";
 			User = host.username;

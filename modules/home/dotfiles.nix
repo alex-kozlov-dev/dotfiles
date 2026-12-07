@@ -8,10 +8,10 @@ in
 {
 	home.file = {
 		".config/worktrunk/config.toml".source = link "worktrunk.toml";
-		".config/herdr/config.toml".source = link "herdr.toml";
-		".config/herdr-automatic-rename/config.sh".source = link "herdr-automatic-rename.config.sh";
 		".config/mise/config.toml".source = link "mise.toml";
-		".hammerspoon/init.lua".source = link "hammerspoon.lua";
+		".config/rex".source = link "rex";
+		# Rex app's own shortcuts (global show/hide hotkey); init.lua keys are separate
+		"Library/Application Support/com.superlogical.rex/Shortcuts/shortcuts.json".source = link "rex/shortcuts.json";
 		".config/ttt/settings.json".source = link "ttt/settings.json";
 		".config/ttt/plugins.ttt.json".source = link "ttt/plugins.ttt.json";
 

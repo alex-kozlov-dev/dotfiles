@@ -9,6 +9,7 @@
 		./shell.nix
 		./tailscale.nix
 		./homebrew.nix
+		./rex.nix
 	];
 
 	home-manager = {

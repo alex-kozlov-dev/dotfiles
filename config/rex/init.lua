@@ -1,0 +1,6 @@
+-- Rex config: key bindings (rex.bind / rex.unbind), custom actions
+-- (rex.action) and key modes. Linked to ~/.config/rex by modules/home/dotfiles.nix.
+--
+-- Rex doesn't watch this file. After editing, run:
+--   rex config check   -- load it and report what it found
+--   rex config reload  -- make the server read it again
